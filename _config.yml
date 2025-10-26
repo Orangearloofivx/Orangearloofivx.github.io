@@ -1,1 +1,29 @@
 theme: jekyll-theme-architect
+
+# Site settings
+title: Your Name - Marketing PhD Student
+description: Personal academic website showcasing research in consumer behavior, digital marketing, and brand strategy
+author: Your Name
+email: your.email@university.edu
+
+# Social links (optional - update with your actual profiles)
+linkedin_username: yourprofile
+twitter_username: yourhandle
+github_username: yourusername
+scholar_url: https://scholar.google.com/yourprofile
+
+# Build settings
+markdown: kramdown
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: About
+    url: /about
+  - title: Research
+    url: /research
+  - title: Publications
+    url: /publications
+  - title: Contact
+    url: /contact
